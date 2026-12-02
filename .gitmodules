@@ -283,3 +283,15 @@
 [submodule "Antigravity/antigravity.google/docs/cli/tutorial/agy-demo"]
 	path = Antigravity/antigravity.google/docs/cli/tutorial/agy-demo
 	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Antigravity/antigravity.google/docs/cli/tutorial/agy-demo.git
+[submodule "Expo/docs.expo.dev/my-app-v58"]
+	path = Expo/docs.expo.dev/my-app-v58
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Expo/docs.expo.dev/my-app-v58.git
+[submodule "Expo/docs.expo.dev/my-app-v58-blank"]
+	path = Expo/docs.expo.dev/my-app-v58-blank
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Expo/docs.expo.dev/my-app-v58-blank.git
+[submodule "Expo/docs.expo.dev/my-app-v58-blank-typescript"]
+	path = Expo/docs.expo.dev/my-app-v58-blank-typescript
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Expo/docs.expo.dev/my-app-v58-blank-typescript.git
+[submodule "Expo/docs.expo.dev/my-app-v58-tabs"]
+	path = Expo/docs.expo.dev/my-app-v58-tabs
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Expo/docs.expo.dev/my-app-v58-tabs.git
