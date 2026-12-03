@@ -295,3 +295,6 @@
 [submodule "Expo/docs.expo.dev/my-app-v58-tabs"]
 	path = Expo/docs.expo.dev/my-app-v58-tabs
 	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Expo/docs.expo.dev/my-app-v58-tabs.git
+[submodule "Laravel/laravel.com/php/docs/installation/getting-started-using-ai/example-app"]
+	path = Laravel/laravel.com/php/docs/installation/getting-started-using-ai/example-app
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Laravel/laravel.com/php/docs/installation/getting-started-using-ai/example-app.git
