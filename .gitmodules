@@ -298,3 +298,15 @@
 [submodule "Laravel/laravel.com/php/docs/installation/getting-started-using-ai/example-app"]
 	path = Laravel/laravel.com/php/docs/installation/getting-started-using-ai/example-app
 	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Laravel/laravel.com/php/docs/installation/getting-started-using-ai/example-app.git
+[submodule "Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-livewire"]
+	path = Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-livewire
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-livewire.git
+[submodule "Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-react"]
+	path = Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-react
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-react.git
+[submodule "Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-svelte"]
+	path = Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-svelte
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-svelte.git
+[submodule "Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-vue"]
+	path = Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-vue
+	url = ssh://andi@192.168.1.254/home/andi/Git/MyDocument/MyIT/Laravel/laravel.com/php/docs/installation/creating-an-application/example-app-starter-kit-vue.git
